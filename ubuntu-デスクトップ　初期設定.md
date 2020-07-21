@@ -30,9 +30,11 @@ fish_config
 - color : Bay Cruise
 - prompt: AcidHub
 
-ターミナルを半透明に
+ターミナル側の設定
 - ハンバーガーメニュー→preferences
-- テーマ作って colors/use transparent backgroundにチェック
+- 透明度 調整
+- Text and Background Color / built-in schemes : white on blackk
+- Palette / built-in schemes : Solarized
 # 各種
 ```
 sudo apt install vim,build-essential,git
