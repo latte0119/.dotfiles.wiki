@@ -23,7 +23,7 @@ sudo apt remove firefox
 ```
 sudo apt install fish
 ```
-## 設定
+### 設定
 ```
 fish_config
 ``` 
