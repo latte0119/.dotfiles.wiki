@@ -8,7 +8,7 @@
 # キーボード設定
 入力モードを英語(US)とmozcにする  
 設定→キーボード・ショートカット→タイピング　を見る  
-super+spaceになっているのでctrl+spaceにする(と楽)  
+super+spaceになっているのでctrl+spaceにする
 # mozc設定
 - 句読点  ．，
 - スペースの入力 半角only
