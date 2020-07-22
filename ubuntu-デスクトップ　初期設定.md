@@ -35,18 +35,20 @@ fish_config
 - 透明度 調整
 - Text and Background Color / built-in schemes : glay on blackk
 - Palette / built-in schemes : Solarized
-# 各種
+# git
 ```
-sudo apt install vim,build-essential,git
+sudo apt install git
 ```
 # githubのssh認証
 ```
-cd ~
+cd ~通りに
 ssh-keygen
 cat id_rsa.pub | xsel --clipboard --input
 ```
 githubの設定から公開鍵を登録
 
+# dotfilesを取得
+readmeの通りに
 
 # 壊れてないか確認しよう
 壊れてたらまたインストールすればええ 人生は冒険や
