@@ -33,7 +33,7 @@ fish_config
 ターミナル側の設定
 - ハンバーガーメニュー→preferences
 - 透明度 調整
-- Text and Background Color / built-in schemes : white on blackk
+- Text and Background Color / built-in schemes : glay on blackk
 - Palette / built-in schemes : Solarized
 # 各種
 ```
