@@ -20,7 +20,7 @@ sudo apt remove firefox
 - fish
 - vim
 - git
-- xsel
+- xclip
 - curl  
 など  
 ターミナル側の設定
