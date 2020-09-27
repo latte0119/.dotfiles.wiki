@@ -34,7 +34,7 @@ sudo apt remove firefox
 ```
 cd ~
 ssh-keygen
-cat id_rsa.pub | xsel --clipboard --input
+cat id_rsa.pub | xclip -selection c
 ```
 githubの設定から公開鍵を登録
 
