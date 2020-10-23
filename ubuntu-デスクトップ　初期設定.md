@@ -5,23 +5,20 @@
 とりあえずインストールしよう
 # 言語設定など
 言語を英語にして再起動するとファイル名を英語に置き換えられる
-# キーボード設定
-入力モードを英語(US)とmozcにする  
-設定→キーボード・ショートカット→タイピング　を見る  
-super+spaceになっているのでctrl+spaceにする  
+
 # chrome入れる
-firefox開く→chromeのページ開く→debファイルをダウンロード→
-ダウンロードされたところにいって インストーラを起動  
-firefox消す
+source listと公開鍵の設定をしてapt get
+
+#firefox消す
 ```
-sudo apt remove firefox
+sudo apt remove --purge firefox
 ```
+
 # 各種
 - fish
 - vim
 - git
 - xclip
-- curl  
 など  
 ターミナル側の設定
 - ハンバーガーメニュー→preferences
