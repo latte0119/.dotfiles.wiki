@@ -18,13 +18,7 @@ sudo apt remove --purge firefox
 - fish
 - vim
 - git
-- xclip
 など  
-ターミナル側の設定
-- ハンバーガーメニュー→preferences
-- 透明度 調整
-- Text and Background Color / built-in schemes : glay on black
-- Palette / built-in schemes : Solarized
 
 
 # githubのssh認証
